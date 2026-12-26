@@ -1,0 +1,6 @@
+gps_log*.csv
+gps_now.*
+*.db
+export.csv
+__pycache__/
+sim_speed.*
